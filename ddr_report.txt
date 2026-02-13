@@ -1,0 +1,62 @@
+1. Property Issue Summary
+- • Dampness → Observed in Hall, Bedroom, Master Bedroom, Kitchen skirting → Suggests water ingress or leakage.
+- • Tile Issues → Hollowness, open/dirty joints, gaps observed in Common Bathroom → Risk of water penetration behind tiles.
+- • Leakage Evidence → Rust/loose plumbing joints, ceiling dampness in Common Bathroom → Indicates active or past plumbing failure.
+- • Cracks & Bio-growth → Observed on External Wall → Potential envelope compromise and aesthetic degradation.
+
+2. Area-wise Observations
+- • Hall
+  - Issue: Dampness at skirting level.
+  - Thermal Evidence: Associated with a cold spot pattern (Avg 21.32 °C).
+  - Impact: Indication of moisture presence.
+- • Common Bathroom
+  - Issue: Tile hollowness, ceiling dampness, open/dirty tile joints, gaps around Nahani Trap.
+  - Thermal Evidence: Potential localized cold spots indicated by dampness/leakage.
+  - Impact: High risk of water seepage.
+- • Bedroom
+  - Issue: Dampness at skirting level.
+  - Thermal Evidence: Associated with a cold spot pattern (Avg 21.32 °C).
+  - Impact: Indication of moisture presence.
+- • Master Bedroom
+  - Issue: Skirting dampness, wall efflorescence, MB Bathroom tile hollowness.
+  - Thermal Evidence: Cold spot pattern for skirting dampness (Avg 21.32 °C).
+  - Impact: Moisture migration and material deterioration.
+- • Kitchen
+  - Issue: Dampness at skirting level.
+  - Thermal Evidence: Associated with a cold spot pattern (Avg 21.32 °C).
+  - Impact: Indication of moisture presence.
+- • Parking Area (Ceiling below Flat 103)
+  - Issue: Seepage observed.
+  - Thermal Evidence: Potential cold spot due to leakage/seepage from above.
+  - Impact: Water damage to structure below.
+- • External Wall
+  - Issue: Crack observed, Algae/fungus/Moss observed (Moderate).
+  - Thermal Evidence: Not detailed for external observations.
+  - Impact: Potential water penetration path.
+
+3. Probable Root Cause
+- • Leakage due to concealed plumbing → Cited for Hall, Bedroom, Master Bedroom, Kitchen dampness.
+- • Leakage due to damage in Nahani trap/Brickbat coba → Cited for Hall, Bedroom, Master Bedroom, Kitchen dampness.
+- • Plumbing issue (seepage/leakage) → Cited for Common Bathroom issues.
+- • Leakage from Common Bathroom above (Flat 103) → Cited for Parking Area seepage.
+- • Moderate external cracks, External plumbing pipes might be leaking moderately → Cited for External Wall issues.
+
+4. Severity Assessment (with reasoning)
+- • Level: Moderate to High (Localized)
+- • Reason: Multiple active dampness sources across various rooms, ceiling seepage, and tile integrity failure suggest significant underlying water management issues.
+
+5. Recommended Actions
+- • Conduct localized water testing → To confirm source of Hall/Bedroom/Kitchen skirting dampness.
+- • Open tile areas for inspection → To check substrate and concealed plumbing in Common Bathroom.
+- • Repair/Seal Nahani Trap joints → To address gaps identified in Common Bathroom.
+- • Address external cracks and bio-growth → To prevent further water ingress via the envelope.
+- • Investigate seepage → To stop flow causing Parking Area ceiling wetness.
+
+6. Additional Notes
+- • Thermal Scan Summary: Cold spots average 21.32 °C (Range 20.1–23.0 °C); Hot spots average 26.35 °C (Range 25.1–28.8 °C).
+- • 30 thermal samples were analyzed.
+
+7. Missing or Unclear Information
+- • Property Age (In years) → Missing Data.
+- • Information regarding previous structural audit or repair work → Missing Data.
+- • Thermal correlation between specific impact points and specific temperature readings → Not explicitly detailed in report text.
